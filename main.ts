@@ -7,16 +7,17 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The count: 47. Digits only, nothing else. It is the honest count of
-// a lived-in browser: far too many to be tidy, far too few to be a
-// cry for help. Forty-seven tabs hints at a life behind it — half
-// read articles, a dozen "I will get to this" pages, and one tab
+// The count: 92. Digits only, nothing else. It is the honest count of
+// a lived-in browser: enough tabs that the favicons have given up and
+// shrunk to slivers, few enough that the browser still opens in the
+// morning without a complaint. Ninety-two tabs hints at a life behind
+// it — a recipe never cooked, a flight never booked, and one tab
 // playing music nobody remembers starting. Surprising, but real.
-const LINE = "47";
+const LINE = "92";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), LINE + "\n", "utf8");
 
 // Written in full twice in this session; the number and logic are unchanged.
-// Second pass: 47 is honest — big enough to surprise, small enough to believe.
+// Second pass: 92 is honest — big enough to surprise, small enough to believe.
