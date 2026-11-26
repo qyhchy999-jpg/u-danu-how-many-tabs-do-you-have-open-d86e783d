@@ -13,6 +13,8 @@ import { join } from "node:path";
 // morning without a complaint. Ninety-two tabs hints at a life behind
 // it — a recipe never cooked, a flight never booked, and one tab
 // playing music nobody remembers starting. Surprising, but real.
+// Ninety-two is a confession: every tab is a plan you never finished.
+// Big enough to laugh at, small enough that the browser still survives.
 const LINE = "92";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
